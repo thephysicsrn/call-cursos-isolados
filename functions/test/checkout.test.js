@@ -3,6 +3,7 @@ import http from 'node:http';
 import test from 'node:test';
 import { createApp } from '../src/app.js';
 import { getInstallmentOptions, resolveOrderPricing } from '../src/pricing.js';
+import { provisionStudentAccount } from '../src/studentProvisioning.js';
 import { isValidCpf, isValidLuhn, validateCheckoutPayload } from '../src/validators.js';
 
 function validCpf() {
@@ -376,4 +377,55 @@ test('confirmed payment triggers Render email service once with Bearer secret', 
   } finally {
     server.close();
   }
+});
+
+test('provisionStudentAccount creates Firebase Auth user and Firestore access doc', async () => {
+  const createdUsers = [];
+  const savedDocs = {};
+
+  const fakeAuth = {
+    async getUserByEmail() {
+      const err = new Error('not found');
+      err.code = 'auth/user-not-found';
+      throw err;
+    },
+    async createUser(input) {
+      createdUsers.push(input);
+      return { uid: 'uid_student_1', email: input.email, displayName: input.displayName };
+    },
+    async generatePasswordResetLink(email) {
+      return `https://sistema-call.firebaseapp.com/__/auth/action?email=${encodeURIComponent(email)}`;
+    },
+  };
+
+  const fakeDb = {
+    collection(col) {
+      return {
+        doc(id) {
+          return {
+            async set(data) {
+              savedDocs[`${col}/${id}`] = { ...(savedDocs[`${col}/${id}`] || {}), ...data };
+            },
+          };
+        },
+      };
+    },
+  };
+
+  const result = await provisionStudentAccount({
+    auth: fakeAuth,
+    db: fakeDb,
+    paymentId: 'pay_prov_1',
+    externalReference: 'CALL-PROV-1',
+    studentName: 'Fernanda Gomes',
+    studentEmail: 'Fernanda@Example.com',
+    studentPhone: '84999991111',
+  });
+
+  assert.equal(result.uid, 'uid_student_1');
+  assert.equal(result.isNewUser, true);
+  assert.ok(result.firstAccessUrl.includes('fernanda%40example.com'));
+  assert.equal(savedDocs['users/uid_student_1'].accessActive, true);
+  assert.equal(savedDocs['users/uid_student_1'].role, 'student');
+  assert.equal(savedDocs['enrollments/pay_prov_1'].studentUid, 'uid_student_1');
 });

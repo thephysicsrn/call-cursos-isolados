@@ -14,6 +14,10 @@
       {
         "source": "/online",
         "destination": "/online.html"
+      },
+      {
+        "source": "/aluno",
+        "destination": "/aluno.html"
       }
     ]
   },
@@ -30,5 +34,14 @@
         "test"
       ]
     }
-  ]
+  ],
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
 }

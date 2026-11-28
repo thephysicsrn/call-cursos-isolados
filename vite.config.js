@@ -12,6 +12,7 @@ export default defineConfig({
         enem: resolve(process.cwd(), 'enem-reta-final/index.html'),
         online: resolve(process.cwd(), 'online.html'),
         onlineDir: resolve(process.cwd(), 'online/index.html'),
+        aluno: resolve(process.cwd(), 'aluno.html'),
       },
     },
   },

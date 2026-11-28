@@ -78,6 +78,7 @@ export function createApp({
   saveEnrollment = async () => {},
   getEnrollment = async () => null,
   updateEnrollmentFromWebhook = async () => {},
+  provisionStudent = async () => null,
   fetchImpl = globalThis.fetch,
 } = {}) {
   const app = express();
@@ -86,8 +87,9 @@ export function createApp({
   app.use(express.json({ limit: '1mb' }));
 
   const emailedPayments = new Set();
+  const provisionedPayments = new Set();
 
-  async function maybeSendConfirmationEmail({
+  async function handleConfirmedPayment({
     safePayment,
     rawPayment,
     fallbackStudent,
@@ -95,16 +97,6 @@ export function createApp({
     asaas,
   }) {
     if (!safePayment?.paid || !safePayment?.id) return;
-    if (emailedPayments.has(safePayment.id)) return;
-
-    const renderEmailUrl =
-      typeof getRenderEmailUrl === 'function' ? getRenderEmailUrl() : process.env.RENDER_EMAIL_URL;
-    if (!renderEmailUrl) return;
-
-    const renderEmailSecret =
-      typeof getRenderEmailSecret === 'function'
-        ? getRenderEmailSecret()
-        : process.env.RENDER_EMAIL_SECRET;
 
     let enrollment = null;
     try {
@@ -112,25 +104,54 @@ export function createApp({
     } catch {
       enrollment = null;
     }
-    if (enrollment?.confirmationEmailSent) {
-      emailedPayments.add(safePayment.id);
-      return;
-    }
 
     let studentName = fallbackStudent?.name || enrollment?.studentName || '';
     let studentEmail = fallbackStudent?.email || enrollment?.studentEmail || '';
+    let studentPhone = fallbackStudent?.mobilePhone || enrollment?.studentPhone || '';
 
     if ((!studentEmail || !studentName) && rawPayment?.customer && asaas) {
       try {
         const customer = await asaas.getCustomer(rawPayment.customer);
         studentName = studentName || customer?.name || '';
         studentEmail = studentEmail || customer?.email || '';
+        studentPhone = studentPhone || customer?.mobilePhone || customer?.phone || '';
       } catch {
-        // Ignore customer lookup errors; email notification is best-effort
+        // Ignore customer lookup errors; provisioning & email are best-effort
       }
     }
 
-    if (!studentEmail) return;
+    let firstAccessUrl = null;
+    if (studentEmail && !provisionedPayments.has(safePayment.id) && !enrollment?.provisionedAt) {
+      try {
+        const provisioned = await provisionStudent({
+          paymentId: safePayment.id,
+          externalReference: safePayment.externalReference || enrollment?.externalReference || null,
+          studentName: studentName || 'Aluno(a)',
+          studentEmail,
+          studentPhone,
+        });
+        if (provisioned?.uid) {
+          provisionedPayments.add(safePayment.id);
+          firstAccessUrl = provisioned.firstAccessUrl || null;
+        }
+      } catch (err) {
+        console.warn('Student account provisioning skipped:', err?.message);
+      }
+    }
+
+    if (emailedPayments.has(safePayment.id) || enrollment?.confirmationEmailSent) {
+      emailedPayments.add(safePayment.id);
+      return;
+    }
+
+    const renderEmailUrl =
+      typeof getRenderEmailUrl === 'function' ? getRenderEmailUrl() : process.env.RENDER_EMAIL_URL;
+    if (!renderEmailUrl || !studentEmail) return;
+
+    const renderEmailSecret =
+      typeof getRenderEmailSecret === 'function'
+        ? getRenderEmailSecret()
+        : process.env.RENDER_EMAIL_SECRET;
 
     try {
       const result = await sendConfirmationViaRender({
@@ -147,6 +168,7 @@ export function createApp({
           value: safePayment.value,
           confirmedDate: safePayment.confirmedDate,
           invoiceUrl: safePayment.invoiceUrl,
+          ...(firstAccessUrl ? { firstAccessUrl } : {}),
         },
       });
 
@@ -271,7 +293,7 @@ export function createApp({
       });
 
       if (safePayment.paid) {
-        await maybeSendConfirmationEmail({
+        await handleConfirmedPayment({
           safePayment,
           rawPayment: payment,
           fallbackStudent: data.customer,
@@ -319,7 +341,7 @@ export function createApp({
       const safePayment = formatSafePaymentStatus(payment);
 
       if (safePayment.paid) {
-        await maybeSendConfirmationEmail({
+        await handleConfirmedPayment({
           safePayment,
           rawPayment: payment,
           asaas,
@@ -363,7 +385,7 @@ export function createApp({
       if (safePayment.paid) {
         const apiKey = typeof getAsaasKey === 'function' ? getAsaasKey() : process.env.ASAAS_API_KEY;
         const asaas = apiKey ? createAsaasClient({ apiKey, baseUrl, fetchImpl }) : null;
-        await maybeSendConfirmationEmail({
+        await handleConfirmedPayment({
           safePayment,
           rawPayment: payment,
           asaas,

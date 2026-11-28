@@ -35,6 +35,7 @@ export function buildPaymentConfirmationEmail({
   value,
   confirmedDate,
   invoiceUrl,
+  firstAccessUrl,
   supportWhatsappUrl = 'https://wa.me/5584981090299',
 }) {
   const firstName = String(studentName || 'Aluno(a)').trim().split(/\s+/)[0];
@@ -55,6 +56,7 @@ export function buildPaymentConfirmationEmail({
     )}`
   );
   const safeInvoiceUrl = invoiceUrl ? escapeHtml(invoiceUrl) : '';
+  const safeFirstAccessUrl = firstAccessUrl ? escapeHtml(firstAccessUrl) : '';
 
   const subject = `Matrícula confirmada no CaLL Online • Pedido ${orderCode}`;
 
@@ -69,7 +71,10 @@ export function buildPaymentConfirmationEmail({
     `Valor: ${amountLabel}`,
     `Data da confirmação: ${dateLabel}`,
     '',
-    'Próximo passo: fale com nossa equipe pedagógica pelo WhatsApp para liberar seu acesso imediato:',
+    firstAccessUrl
+      ? `Crie sua senha de acesso ao Portal do Aluno: ${firstAccessUrl}`
+      : 'Acesse o Portal do Aluno com seu e-mail e senha: https://sistema-call.web.app/aluno',
+    'Suporte pedagógico via WhatsApp:',
     `${supportWhatsappUrl}`,
     invoiceUrl ? `Comprovante Asaas: ${invoiceUrl}` : '',
     '',
@@ -136,14 +141,24 @@ export function buildPaymentConfirmationEmail({
 
               <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 auto;">
                 <tr>
+                  ${
+                    safeFirstAccessUrl
+                      ? `<td style="border-radius:10px; background-color:#29D9C2;">
+                           <a href="${safeFirstAccessUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:13px 22px; font-size:14px; font-weight:800; color:#052924; text-decoration:none;">
+                             Criar senha e acessar portal
+                           </a>
+                         </td>
+                         <td style="width:10px;"></td>`
+                      : ''
+                  }
                   <td style="border-radius:10px; background-color:#10B981;">
                     <a href="${safeWhatsapp}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:13px 24px; font-size:14px; font-weight:800; color:#022B14; text-decoration:none;">
-                      Liberar meu acesso no WhatsApp
+                      Falar no WhatsApp
                     </a>
                   </td>
                   ${
                     safeInvoiceUrl
-                      ? `<td style="width:12px;"></td>
+                      ? `<td style="width:10px;"></td>
                          <td style="border-radius:10px; border:1px solid #29D9C2;">
                            <a href="${safeInvoiceUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:12px 18px; font-size:13px; font-weight:700; color:#29D9C2; text-decoration:none;">
                              Ver comprovante

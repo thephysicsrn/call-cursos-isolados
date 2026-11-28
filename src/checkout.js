@@ -437,16 +437,19 @@ export function initCheckout() {
       <p style="font-size:0.9rem; color:#CBD5E1; max-width:460px; margin:0 auto 12px;">
         ${
           isConfirmed
-            ? 'Pagamento aprovado com sucesso. Bem-vindo(a) ao <strong>CaLL Online</strong>! Em instantes você receberá as instruções de acesso no seu e-mail e WhatsApp.'
-            : 'Seu pagamento com cartão está em processamento pelo Asaas. Assim que for aprovado, seu acesso ao <strong>CaLL Online</strong> será liberado.'
+            ? 'Pagamento aprovado com sucesso. Bem-vindo(a) ao <strong>CaLL Online</strong>! Sua conta já foi criada com o e-mail da compra — acesse o Portal do Aluno e clique em <strong>Primeiro acesso</strong> para definir sua senha.'
+            : 'Seu pagamento com cartão está em processamento pelo Asaas. Assim que for aprovado, seu acesso ao <strong>CaLL Online</strong> será liberado no Portal do Aluno.'
         }
       </p>
       <div style="font-size:0.8rem; color:#94A3B8; margin-bottom:14px;">
         Código da matrícula: <strong style="color:#29D9C2;">${payment.externalReference || payment.id}</strong>
       </div>
       <div class="co-result-actions">
-        <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}" target="_blank" rel="noopener noreferrer" class="co-submit-btn" style="text-decoration:none; width:auto; padding:12px 20px;">
-          Liberar acesso via WhatsApp
+        <a href="/aluno.html" class="co-submit-btn" style="text-decoration:none; width:auto; padding:12px 20px;">
+          Acessar Portal do Aluno
+        </a>
+        <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waText}" target="_blank" rel="noopener noreferrer" class="co-btn-secondary">
+          Suporte via WhatsApp
         </a>
         ${receiptBtn}
       </div>

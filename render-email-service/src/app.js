@@ -94,6 +94,7 @@ export function createEmailApp({
         value: body.value ?? 997.0,
         confirmedDate: body.confirmedDate || null,
         invoiceUrl: body.invoiceUrl || null,
+        firstAccessUrl: body.firstAccessUrl || null,
       });
 
       rememberSent(paymentId);

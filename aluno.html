@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal do Aluno • CaLL Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/assets/logo-call-hd.png" />
+  <link rel="stylesheet" href="/src/online.css" />
+  <link rel="stylesheet" href="/src/aluno.css" />
+</head>
+
+<body>
+  <div class="grid-background"></div>
+  <div class="ambient-glow-cyan"></div>
+  <div class="ambient-glow-amber"></div>
+
+  <header class="site-nav">
+    <div class="nav-wrapper">
+      <a href="/online.html" class="nav-logo-group" aria-label="CaLL Online">
+        <img src="/assets/logo-call-hd.png" alt="CaLL Cursos Isolados" class="nav-logo-img" />
+        <span class="badge-online-pill">PORTAL DO ALUNO</span>
+      </a>
+      <div class="nav-actions-group">
+        <a href="/online.html" class="btn-student-login">Voltar ao site</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="aluno-main">
+    <div class="container">
+      <!-- Auth Loading -->
+      <section id="aluno-loading" class="aluno-card aluno-auth-card">
+        <p style="color:#94A3B8; text-align:center;">Verificando sessão...</p>
+      </section>
+
+      <!-- Login / Primeiro Acesso -->
+      <section id="aluno-auth-section" class="aluno-card aluno-auth-card" style="display:none;">
+        <div class="aluno-card-header">
+          <span class="aluno-pill">Acesso do Estudante</span>
+          <h1 class="aluno-title">Entrar no CaLL Online</h1>
+          <p class="aluno-subtitle">
+            Use o e-mail informado na sua matrícula. Se acabou de pagar, clique em <strong>Primeiro acesso</strong> para definir sua senha.
+          </p>
+        </div>
+
+        <form id="aluno-login-form" class="aluno-form" novalidate>
+          <div class="aluno-field">
+            <label for="aluno-email">E-mail</label>
+            <input id="aluno-email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" required />
+          </div>
+
+          <div class="aluno-field" id="aluno-password-group">
+            <label for="aluno-password">Senha</label>
+            <input id="aluno-password" type="password" autocomplete="current-password" placeholder="Sua senha" required />
+          </div>
+
+          <div id="aluno-auth-feedback" class="aluno-feedback" role="alert" style="display:none;"></div>
+
+          <button type="submit" id="aluno-submit-btn" class="btn-cta-giant" style="width:100%;">
+            <span>Entrar na plataforma</span>
+          </button>
+        </form>
+
+        <div class="aluno-auth-links">
+          <button type="button" id="aluno-toggle-reset" class="aluno-link-btn">
+            Primeiro acesso ou esqueci minha senha
+          </button>
+          <a href="/online.html#oferta" class="aluno-link-muted">Ainda não sou aluno — ver planos</a>
+        </div>
+      </section>
+
+      <!-- Logged-in Student Dashboard -->
+      <section id="aluno-dashboard" class="aluno-dashboard" style="display:none;">
+        <div class="aluno-card aluno-welcome-card">
+          <div>
+            <span id="aluno-access-badge" class="aluno-status-badge">Verificando matrícula...</span>
+            <h1 class="aluno-title" id="aluno-greeting">Olá!</h1>
+            <p class="aluno-subtitle" id="aluno-meta"></p>
+          </div>
+          <div class="aluno-welcome-actions">
+            <button type="button" id="aluno-logout-btn" class="btn-student-login">Sair</button>
+          </div>
+        </div>
+
+        <div id="aluno-locked-notice" class="aluno-card aluno-locked-card" style="display:none;">
+          <h2 style="color:#FFFFFF; font-family:var(--font-heading); font-size:1.25rem; margin-bottom:8px;">
+            Matrícula ainda não ativada para este e-mail
+          </h2>
+          <p style="color:#94A3B8; font-size:0.95rem; margin-bottom:18px;">
+            Se você já realizou o pagamento por Pix ou Boleto, aguarde a compensação ou envie o comprovante para nossa equipe liberar o acesso imediatamente.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="/online.html#oferta" class="btn-cta-giant">Garantir minha vaga</a>
+            <a href="https://wa.me/5584981090299?text=Ol%C3%A1!%20Fiz%20o%20pagamento%20do%20CaLL%20Online%20e%20preciso%20liberar%20meu%20acesso." target="_blank" rel="noopener noreferrer" class="btn-student-login">Falar com suporte</a>
+          </div>
+        </div>
+
+        <div id="aluno-modules-grid" class="aluno-modules-grid" style="display:none;">
+          <article class="aluno-card aluno-module-card">
+            <span class="aluno-module-tag">Módulo 01 • Em construção</span>
+            <h3>Redação Nota 1000</h3>
+            <p>Aulas estruturadas por competência, repertórios socioculturais e projeto de texto.</p>
+          </article>
+          <article class="aluno-card aluno-module-card">
+            <span class="aluno-module-tag">Módulo 02 • Em construção</span>
+            <h3>Linguagens, Códigos e TRI</h3>
+            <p>Estratégias de leitura, interpretação e foco nos itens de maior coerência na TRI.</p>
+          </article>
+          <article class="aluno-card aluno-module-card">
+            <span class="aluno-module-tag">Módulo 03 • Em construção</span>
+            <h3>Correções com Áudio (72h)</h3>
+            <p>Envio de redações manuscritas e devolutivas em áudio comentadas pelos professores.</p>
+          </article>
+          <article class="aluno-card aluno-module-card">
+            <span class="aluno-module-tag">Módulo 04 • Em construção</span>
+            <h3>Lock In &amp; Simulados</h3>
+            <p>Treinos cronometrados de 5 a 30 minutos e acompanhamento do seu histórico de notas.</p>
+          </article>
+        </div>
+
+        <div id="aluno-enrollments-box" class="aluno-card" style="display:none; margin-top:20px;">
+          <h3 style="color:#FFFFFF; font-family:var(--font-heading); font-size:1.05rem; margin-bottom:12px;">
+            Histórico de Matrículas
+          </h3>
+          <div id="aluno-enrollments-list" class="aluno-enrollments-list"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="/src/aluno.js"></script>
+</body>
+
+</html>
