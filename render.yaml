@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: call-online-email
+    runtime: node
+    plan: free
+    rootDir: render-email-service
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: EMAIL_SERVICE_SECRET
+        generateValue: true
+      - key: ASAAS_WEBHOOK_TOKEN
+        sync: false
+      - key: ASAAS_API_KEY
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_SECURE
+        value: "true"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: MAIL_FROM
+        value: "CaLL Online <secretaria@callnatal.com.br>"
+      - key: NOTIFY_ADMIN_EMAIL
+        value: "secretaria@callnatal.com.br"
+      - key: SUPPORT_WHATSAPP_URL
+        value: "https://wa.me/5584981090299"

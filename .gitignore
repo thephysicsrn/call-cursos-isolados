@@ -1,9 +1,20 @@
 node_modules/
+functions/node_modules/
+render-email-service/node_modules/
 dist/
 .DS_Store
 *.log
 .env
 .env.*
+functions/.env
+functions/.env.*
+!functions/.env.example
+render-email-service/.env
+render-email-service/.env.*
+!render-email-service/.env.example
+functions/.secret.local
+*.local
+.firebase/
 impeccable/
 
 site-callnatal-pronto.zip

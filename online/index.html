@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaLL Online • Plataforma Completa de Redação e Linguagens | ENEM e Vestibulares</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Prepare-se para o ENEM e Vestibulares com a plataforma CaLL Online. Metodologia consagrada dos professores Rosemberg Ramalho e Marco Aurélio: correção humana com áudio em até 72h, simulados TRI e laboratório de temas." />
+  <meta name="keywords"
+    content="call online, curso redacao online, redacao enem 1000, linguagens enem, rosemberg ramalho, marco aurelio, plataforma enem, correcao redacao enem" />
+  <meta name="author" content="CaLL - Centro de Aperfeiçoamento de Língua e Linguagem" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.callnatal.com.br/online" />
+  <meta property="og:title" content="CaLL Online • 44 semanas até a sua aprovação no ENEM" />
+  <meta property="og:description"
+    content="A preparação definitiva em Redação e Linguagens. Correção individual em áudio em 72h, método de autoria nota 1000 e 7 dias de garantia incondicional." />
+  <meta property="og:image" content="/assets/logo-call-hd.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/logo-call-hd.png" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/src/online.css" />
+</head>
+
+<body>
+
+  <!-- Background Grid & Glows -->
+  <div class="grid-background"></div>
+  <div class="ambient-glow-cyan"></div>
+  <div class="ambient-glow-amber"></div>
+
+  <!-- Top Announcement Ticker Bar -->
+  <div class="top-ticker" id="top-ticker">
+    <div class="ticker-track">
+      <div class="ticker-item"><span>Matrículas abertas Turma 2026/2027</span><span class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Correção humana individual com áudio em até 72h</span><span
+          class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Garantia incondicional de 7 dias com risco zero</span><span
+          class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Acesso imediato à plataforma completa</span><span class="ticker-star">✦</span>
+      </div>
+      <div class="ticker-item"><span>Matrículas abertas Turma 2026/2027</span><span class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Correção humana individual com áudio em até 72h</span><span
+          class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Garantia incondicional de 7 dias com risco zero</span><span
+          class="ticker-star">✦</span></div>
+      <div class="ticker-item"><span>Acesso imediato à plataforma completa</span><span class="ticker-star">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation (Inspired by Ferretto) -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-wrapper">
+      <a href="/online.html" class="nav-logo-group" aria-label="CaLL Online - Início">
+        <img src="/assets/logo-call-hd.png" alt="CaLL Cursos Isolados" class="nav-logo-img" />
+        <span class="badge-online-pill">ONLINE</span>
+      </a>
+
+      <nav class="nav-menu-links">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#recursos">A Plataforma</a>
+        <a href="#para-quem-e">Para quem é</a>
+        <a href="#professores">Professores</a>
+        <a href="#aprovados">Aprovados</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="nav-actions-group">
+        <a href="https://wa.me/5584981090299?text=Ol%C3%A1!%20J%C3%A1%20sou%20aluno%20do%20CaLL%20Online%20e%20preciso%20de%20suporte."
+          target="_blank" rel="noopener noreferrer" class="btn-student-login">Já sou aluno</a>
+        <button class="mobile-hamburger" id="mobile-hamburger" aria-label="Abrir menu de navegação">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer">
+    <div class="mobile-drawer-header">
+      <div class="nav-logo-group">
+        <img src="/assets/logo-call-hd.png" alt="Logo CaLL" class="nav-logo-img" />
+        <span class="badge-online-pill">ONLINE</span>
+      </div>
+      <button id="close-mobile-nav" class="mobile-drawer-close" aria-label="Fechar menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer-nav">
+      <a href="#como-funciona" class="mobile-drawer-link">Como funciona</a>
+      <a href="#recursos" class="mobile-drawer-link">A Plataforma</a>
+      <a href="#para-quem-e" class="mobile-drawer-link">Para quem é</a>
+      <a href="#professores" class="mobile-drawer-link">Professores</a>
+      <a href="#aprovados" class="mobile-drawer-link">Aprovados</a>
+      <a href="#garantia" class="mobile-drawer-link">Garantia</a>
+      <a href="#oferta" class="mobile-drawer-link">Oferta</a>
+      <a href="#duvidas" class="mobile-drawer-link">Dúvidas</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="#oferta" class="btn-cta-giant mobile-drawer-link" style="width:100%; text-align:center;">Garantir minha
+        vaga</a>
+      <a href="https://wa.me/5584981090299?text=Ol%C3%A1!%20J%C3%A1%20sou%20aluno%20do%20CaLL%20Online%20e%20preciso%20de%20suporte."
+        target="_blank" rel="noopener noreferrer" class="btn-student-login"
+        style="display:block; text-align:center; margin-top:12px;">Já sou aluno</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-online-section" id="como-funciona">
+      <div class="container hero-grid">
+
+        <div class="hero-text-col">
+          <h1 class="hero-main-title hero-title-revamped">
+            <span class="hero-eyebrow-tag">ENEM E VESTIBULARES</span>
+            <span class="hero-title-main">LINGUAGENS<br />+ REDAÇÃO</span>
+            <span class="hero-title-bottom">
+              <span class="highlight-pill-cyan">44 semanas</span>
+              <span class="hero-title-bottom-text">para chegar à aprovação</span>
+            </span>
+          </h1>
+
+          <p class="hero-lead-text">
+            A preparação completa em Redação e Linguagens, com os professores e o método que já aprovaram mais de 15.000
+            estudantes em Medicina, Direito e nas federais mais concorridas — agora 100% online com acompanhamento
+            individual.
+          </p>
+
+          <div class="hero-price-anchor">
+            <span class="hero-price-tag-label">APENAS</span>
+            <div class="hero-price-highlight">
+              <span class="hero-price-main">R$ 99,90</span>
+              <span class="hero-price-period">/mês</span>
+              <span class="hero-price-badge-sub">na condição de lançamento</span>
+            </div>
+            <p class="hero-price-micro">12x de R$ 99,90 sem juros, ou R$ 997,00 à vista no plano completo</p>
+          </div>
+
+          <a href="#oferta" class="btn-cta-giant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Garantir minha vaga</span>
+          </a>
+
+          <p class="hero-guarantee-note">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#29D9C2" stroke-width="2.2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span>Compra 100% segura. 7 dias de garantia incondicional.</span>
+          </p>
+
+          <div class="hero-tag-pills">
+            <span class="tag-pill-cyan">Oferta por tempo limitado</span>
+            <span class="tag-pill-amber">✔ Garantia de 7 dias</span>
+            <span class="tag-pill-cyan">🎙️ Correção humana em áudio</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Large Hero Visual (Inspired by Image 2 - 3D Wireframe Globe & Large Figure) -->
+        <div class="hero-visual-col">
+          <div class="hero-visual-stage">
+
+            <!-- 3D Wireframe Cyber Globe with Orbital Rings (Image 2 style) -->
+            <div class="hero-tech-globe-wrap">
+              <svg class="hero-wireframe-globe" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="globeGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#29D9C2" stop-opacity="0.22" />
+                    <stop offset="60%" stop-color="#071A8C" stop-opacity="0.12" />
+                    <stop offset="100%" stop-color="transparent" />
+                  </radialGradient>
+                </defs>
+                <circle cx="160" cy="160" r="130" fill="url(#globeGlow)" />
+                <ellipse cx="160" cy="160" rx="148" ry="54" stroke="#29D9C2" stroke-width="1.6" stroke-opacity="0.65"
+                  stroke-dasharray="5 5" transform="rotate(-25 160 160)" />
+                <ellipse cx="160" cy="160" rx="156" ry="62" stroke="#FFAE58" stroke-width="1.4" stroke-opacity="0.55"
+                  transform="rotate(35 160 160)" />
+                <circle cx="160" cy="160" r="112" stroke="#29D9C2" stroke-width="1.2" stroke-opacity="0.45" />
+                <ellipse cx="160" cy="160" rx="112" ry="38" stroke="#29D9C2" stroke-width="1" stroke-opacity="0.38" />
+                <ellipse cx="160" cy="160" rx="112" ry="78" stroke="#29D9C2" stroke-width="1" stroke-opacity="0.38" />
+                <ellipse cx="160" cy="160" rx="38" ry="112" stroke="#29D9C2" stroke-width="1" stroke-opacity="0.38" />
+                <ellipse cx="160" cy="160" rx="78" ry="112" stroke="#29D9C2" stroke-width="1" stroke-opacity="0.38" />
+                <circle cx="282" cy="112" r="4.5" fill="#29D9C2" />
+                <circle cx="44" cy="202" r="4" fill="#FFAE58" />
+                <circle cx="212" cy="286" r="3.5" fill="#29D9C2" />
+              </svg>
+            </div>
+
+            <!-- Floating Tech Badges (Positioned cleanly around the globe on the left, leaving student free) -->
+            <div class="tech-badge-card tech-badge-card-1">
+              <span class="tech-badge-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg> CENTRAL POTIGUAR</span>
+              <span class="tech-badge-value">NATAL E TODO O BRASIL</span>
+            </div>
+
+            <div class="tech-badge-card tech-badge-card-2">
+              <span class="tech-badge-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                </svg> METODOLOGIA 960+</span>
+              <span class="tech-badge-value">REDAÇÃO E LINGUAGENS</span>
+            </div>
+
+            <div class="tech-badge-card tech-badge-card-3">
+              <span class="tech-badge-tag"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg> RESULTADOS REAIS</span>
+              <span class="tech-badge-value">+15.000 APROVADOS</span>
+            </div>
+
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PLATFORM SECTION -->
+    <section class="platform-section" id="recursos">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Do primeiro dia até <span class="highlight-pill-amber">a sua aprovação</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            Sem fórmula mágica. Um plano que cabe na sua rotina, correção humana aprofundada com áudio que funciona de
+            verdade e um time que já levou milhares até a vaga.
+          </p>
+        </div>
+
+        <div class="platform-showcase-split">
+
+          <div class="platform-tabs-list" role="tablist">
+
+            <button class="platform-tab-item active" data-tab="tab-pep" role="tab" aria-selected="true">
+              <div class="tab-item-header">
+                <span class="tab-num">01</span>
+                <span class="tab-arrow">➔</span>
+              </div>
+              <div class="tab-title-text">PEP, o seu Planejador de Estudos</div>
+              <p class="tab-desc-text">O cronograma montado com o tempo exato que você tem disponível.</p>
+            </button>
+
+            <button class="platform-tab-item" data-tab="tab-correcao" role="tab" aria-selected="false">
+              <div class="tab-item-header">
+                <span class="tab-num">02</span>
+                <span class="tab-arrow">➔</span>
+              </div>
+              <div class="tab-title-text">Central de Correção com Áudio</div>
+              <p class="tab-desc-text">Devolução em até 72h com áudio gravado e análise das 5 competências.</p>
+            </button>
+
+            <button class="platform-tab-item" data-tab="tab-temas" role="tab" aria-selected="false">
+              <div class="tab-item-header">
+                <span class="tab-num">03</span>
+                <span class="tab-arrow">➔</span>
+              </div>
+              <div class="tab-title-text">Laboratório de Temas & Repertório</div>
+              <p class="tab-desc-text">+120 propostas inéditas e repertórios filosóficos e sociológicos validados.</p>
+            </button>
+
+            <button class="platform-tab-item" data-tab="tab-lockin" role="tab" aria-selected="false">
+              <div class="tab-item-header">
+                <span class="tab-num">04</span>
+                <span class="tab-arrow">➔</span>
+              </div>
+              <div class="tab-title-text">Lock In: monte a sua prática</div>
+              <p class="tab-desc-text">Você escolhe o assunto, formato e quanto tempo tem (a partir de 5 min).</p>
+            </button>
+
+            <button class="platform-tab-item" data-tab="tab-metricas" role="tab" aria-selected="false">
+              <div class="tab-item-header">
+                <span class="tab-num">05</span>
+                <span class="tab-arrow">➔</span>
+              </div>
+              <div class="tab-title-text">Painel de Evolução & Métricas</div>
+              <p class="tab-desc-text">Taxa de acerto, histórico de notas na TRI e o que revisar para crescer.</p>
+            </button>
+
+          </div>
+
+          <div class="platform-display-card">
+
+            <!-- PANEL 01: PEP Planejador -->
+            <div class="tab-panel-view active" id="tab-pep">
+              <span class="display-badge-pill">PLANEJADOR INTELIGENTE</span>
+              <h3 class="display-main-heading">Cronograma adaptativo: estude no seu ritmo</h3>
+
+              <div class="mockup-window">
+                <div class="mockup-header-bar">
+                  <div class="mockup-dot mockup-dot-red"></div>
+                  <div class="mockup-dot mockup-dot-yellow"></div>
+                  <div class="mockup-dot mockup-dot-green"></div>
+                  <span
+                    style="font-size:0.75rem; color:#64748B; margin-left:8px;">portal.callonline.com.br/planejador</span>
+                </div>
+                <div class="mockup-body">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
+                    <div>
+                      <div style="font-size:0.75rem; color:#29D9C2; font-weight:700;">SUA SEMANA ATUAL • SEMANA 12 DE 44
+                      </div>
+                      <div style="font-size:1.15rem; font-weight:800; color:#FFFFFF;">Competência 3: Projeto de Texto e
+                        Argumentação</div>
+                    </div>
+                    <div style="text-align:right;">
+                      <span style="font-size:0.75rem; color:#94A3B8;">Progresso geral:</span>
+                      <strong style="color:#FFAE58; font-size:1rem; display:block;">78% concluído</strong>
+                    </div>
+                  </div>
+
+                  <div
+                    style="background:#141C28; border-radius:8px; padding:14px; margin-bottom:12px; display:flex; align-items:center; justify-content:space-between;">
+                    <div style="display:flex; align-items:center; gap:12px;">
+                      <span
+                        style="width:28px; height:28px; border-radius:50%; background:#29D9C2; color:#052720; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.8rem;">✓</span>
+                      <div>
+                        <div style="font-size:0.88rem; font-weight:700; color:#FFFFFF;">Aula 01: O que a banca procura
+                          na Competência 3</div>
+                        <div style="font-size:0.78rem; color:#64748B;">Prof. Rosemberg Ramalho • 28 min</div>
+                      </div>
+                    </div>
+                    <span style="font-size:0.75rem; color:#29D9C2; font-weight:700;">CONCLUÍDO</span>
+                  </div>
+
+                  <div
+                    style="background:#141C28; border-radius:8px; padding:14px; display:flex; align-items:center; justify-content:space-between; border-left:3px solid #FFAE58;">
+                    <div style="display:flex; align-items:center; gap:12px;">
+                      <span
+                        style="width:28px; height:28px; border-radius:50%; background:#FFAE58; color:#1A0D00; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:0.8rem;">▶</span>
+                      <div>
+                        <div style="font-size:0.88rem; font-weight:700; color:#FFFFFF;">Aula 02: Projeto de Texto
+                          Estratégico e Autoria</div>
+                        <div style="font-size:0.78rem; color:#94A3B8;">Prof. Rosemberg Ramalho • 34 min</div>
+                      </div>
+                    </div>
+                    <span
+                      style="background:rgba(255,174,88,0.2); color:#FFAE58; font-size:0.72rem; padding:4px 8px; border-radius:4px; font-weight:700;">PRÓXIMA</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="display-bottom-tags">
+                <span class="bottom-pill-tag">Metas diárias ajustadas</span>
+                <span class="bottom-pill-tag">Vídeos em alta definição</span>
+                <span class="bottom-pill-tag">Controle de streak</span>
+              </div>
+            </div>
+
+            <!-- PANEL 02: Central de Correção com Áudio -->
+            <div class="tab-panel-view" id="tab-correcao">
+              <span class="display-badge-pill">CORREÇÃO CIRÚRGICA</span>
+              <h3 class="display-main-heading">Áudio do corretor + notas nas 5 competências</h3>
+
+              <div class="mockup-window">
+                <div class="mockup-header-bar">
+                  <div class="mockup-dot mockup-dot-red"></div>
+                  <div class="mockup-dot mockup-dot-yellow"></div>
+                  <div class="mockup-dot mockup-dot-green"></div>
+                  <span
+                    style="font-size:0.75rem; color:#64748B; margin-left:8px;">portal.callonline.com.br/redacao/8492</span>
+                </div>
+                <div class="mockup-body essay-correction-view">
+
+                  <div class="essay-paper">
+                    <p style="margin-bottom:8px;">
+                      Na obra "Modernidade Líquida", o sociólogo Zygmunt Bauman elucida que a fragilidade dos vínculos
+                      contemporâneos... <span class="essay-hl-c2">repertório legitimado e articulado</span> ...Nesse
+                      contexto, percebe-se que no Brasil a questão da inclusão digital enfrenta entraves estruturais.
+                    </p>
+                    <p>
+                      Com efeito, cabe destacar que a falta de infraestrutura nas regiões periféricas potencializa o
+                      abismo social. <span class="essay-hl-c3">Projeto de texto coerente</span> ... <span
+                        class="essay-hl-c1">desvio de concordância verbal corrigido</span> ...
+                    </p>
+                  </div>
+
+                  <div class="correction-feedback-sidebar">
+                    <div class="audio-feedback-player">
+                      <div class="audio-header">
+                        <span>FEEDBACK EM ÁUDIO</span>
+                        <span>02:45 min</span>
+                      </div>
+                      <div class="audio-controls">
+                        <button class="btn-play-audio" id="btn-play-audio-sim" title="Ouvir áudio do corretor">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                          </svg>
+                        </button>
+                        <div class="audio-waveform">
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                          <span class="audio-bar"></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="competency-score-summary">
+                      <div class="score-row"><span>C1 (Gramática):</span><strong>160 / 200</strong></div>
+                      <div class="score-row"><span>C2 (Tema e Repertório):</span><strong>200 / 200</strong></div>
+                      <div class="score-row"><span>C3 (Projeto de Texto):</span><strong>200 / 200</strong></div>
+                      <div class="score-row"><span>C4 (Coesão):</span><strong>200 / 200</strong></div>
+                      <div class="score-row"><span>C5 (Intervenção):</span><strong>200 / 200</strong></div>
+                      <div class="score-row"><span>NOTA FINAL:</span><strong
+                          style="color:#29D9C2; font-size:1.1rem;">960 pontos</strong></div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="display-bottom-tags">
+                <span class="bottom-pill-tag">Devolução em até 72h</span>
+                <span class="bottom-pill-tag">Banca humana experiente</span>
+                <span class="bottom-pill-tag">Sem respostas robóticas de IA</span>
+              </div>
+            </div>
+
+            <!-- PANEL 03: Laboratório de Temas -->
+            <div class="tab-panel-view" id="tab-temas">
+              <span class="display-badge-pill">REPERTÓRIO LEGÍTIMO</span>
+              <h3 class="display-main-heading">+120 propostas inéditas com repertório validado</h3>
+
+              <div class="mockup-window">
+                <div class="mockup-header-bar">
+                  <div class="mockup-dot mockup-dot-red"></div>
+                  <div class="mockup-dot mockup-dot-yellow"></div>
+                  <div class="mockup-dot mockup-dot-green"></div>
+                  <span
+                    style="font-size:0.75rem; color:#64748B; margin-left:8px;">portal.callonline.com.br/laboratorio-temas</span>
+                </div>
+                <div class="mockup-body">
+                  <div
+                    style="background:#131B27; border:1px solid rgba(41,217,194,0.3); border-radius:10px; padding:18px; margin-bottom:14px;">
+                    <span
+                      style="background:rgba(41,217,194,0.15); color:#29D9C2; font-size:0.7rem; font-weight:800; padding:2px 8px; border-radius:999px;">EIXO:
+                      TECNOLOGIA & ÉTICA</span>
+                    <h4 style="font-size:1.1rem; color:#FFFFFF; margin:8px 0;">Desafios éticos da Inteligência
+                      Artificial no mercado de trabalho brasileiro</h4>
+                    <p style="font-size:0.82rem; color:#94A3B8; margin-bottom:12px;">Com texto motivador do IPEA, dados
+                      estatísticos recentes e propostas de intervenção nos ministérios competentes.</p>
+
+                    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                      <span
+                        style="font-size:0.75rem; background:#1C2638; padding:4px 8px; border-radius:4px; color:#FFAE58;">📖
+                        Repertório: Domenico De Masi (Ócio Criativo)</span>
+                      <span
+                        style="font-size:0.75rem; background:#1C2638; padding:4px 8px; border-radius:4px; color:#FFAE58;">📜
+                        Repertório: CF/88 Artigo 6º</span>
+                      <span
+                        style="font-size:0.75rem; background:#1C2638; padding:4px 8px; border-radius:4px; color:#FFAE58;">💡
+                        Filósofo: Byung-Chul Han</span>
+                    </div>
+                  </div>
+
+                  <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span style="font-size:0.8rem; color:#94A3B8;">Acesse a folha padrão ENEM para impressão ou
+                      digitação direta.</span>
+                    <button
+                      style="background:#29D9C2; color:#052720; font-weight:700; border:none; padding:8px 16px; border-radius:6px; font-size:0.8rem; cursor:pointer;">Escrever
+                      sobre este tema</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="display-bottom-tags">
+                <span class="bottom-pill-tag">Eixos temáticos cobrindo 100% da prova</span>
+                <span class="bottom-pill-tag">Redações nota 1000 comentadas</span>
+                <span class="bottom-pill-tag">Modelos de intervenção C5</span>
+              </div>
+            </div>
+
+            <!-- PANEL 04: Lock In Prática Express -->
+            <div class="tab-panel-view" id="tab-lockin">
+              <span class="display-badge-pill">LOCK IN</span>
+              <h3 class="display-main-heading">Cinco minutos livres? Vira treino de Linguagens</h3>
+
+              <div class="mockup-window">
+                <div class="mockup-header-bar">
+                  <div class="mockup-dot mockup-dot-red"></div>
+                  <div class="mockup-dot mockup-dot-yellow"></div>
+                  <div class="mockup-dot mockup-dot-green"></div>
+                  <span
+                    style="font-size:0.75rem; color:#64748B; margin-left:8px;">portal.callonline.com.br/lockin</span>
+                </div>
+                <div class="mockup-body">
+                  <div class="lockin-mockup-grid">
+
+                    <div class="lockin-col-box">
+                      <div class="lockin-col-title">1. Escolha a Habilidade ou Assunto:</div>
+                      <div class="lockin-option-item selected">
+                        <span>Figuras de Linguagem e Ironia</span>
+                        <span style="color:#29D9C2; font-weight:800;">✓</span>
+                      </div>
+                      <div class="lockin-option-item">
+                        <span>Variação Linguística & Norma Padrão</span>
+                        <span style="color:#64748B;">+</span>
+                      </div>
+                      <div class="lockin-option-item">
+                        <span>Coesão Referencial & Conectivos</span>
+                        <span style="color:#64748B;">+</span>
+                      </div>
+                      <div class="lockin-option-item">
+                        <span>Estratégias de Argumentação</span>
+                        <span style="color:#64748B;">+</span>
+                      </div>
+                    </div>
+
+                    <div class="lockin-col-box">
+                      <div class="lockin-col-title">2. Formato e Duração:</div>
+
+                      <div style="font-size:0.75rem; color:#94A3B8; margin-bottom:6px;">Tipo de Prática:</div>
+                      <div style="display:flex; gap:6px; margin-bottom:14px;">
+                        <button class="time-btn active">Múltipla escolha</button>
+                        <button class="time-btn">Flashcard</button>
+                      </div>
+
+                      <div style="font-size:0.75rem; color:#94A3B8; margin-bottom:6px;">Quanto tempo você tem agora?
+                      </div>
+                      <div class="lockin-time-selector">
+                        <button class="time-btn active">5 min</button>
+                        <button class="time-btn">10 min</button>
+                        <button class="time-btn">15 min</button>
+                        <button class="time-btn">30 min</button>
+                      </div>
+                    </div>
+
+                  </div>
+
+                  <div
+                    style="margin-top:16px; background:#141C2A; padding:14px; border-radius:8px; border:1px solid rgba(255,255,255,0.06);">
+                    <div style="font-size:0.78rem; color:#FFAE58; font-weight:700; margin-bottom:6px;">TESTE INTERATIVO
+                      RÁPIDO:</div>
+                    <p style="font-size:0.84rem; color:#FFFFFF; margin-bottom:10px;">
+                      "Não obstante as dificuldades econômicas, o projeto educacional foi mantido com êxito." Qual é a
+                      relação lógica estabelecida pelo conectivo em destaque?
+                    </p>
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                      <button class="quiz-alt-btn time-btn" data-correct="false"
+                        style="text-align:left; padding:8px 10px;">A) Causa e consequência</button>
+                      <button class="quiz-alt-btn time-btn" data-correct="true"
+                        style="text-align:left; padding:8px 10px;">B) Concessão / Oposição atenuada</button>
+                    </div>
+                    <div id="lockin-quiz-feedback"></div>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="display-bottom-tags">
+                <span class="bottom-pill-tag">Flashcard, múltipla escolha, verdadeiro ou falso</span>
+                <span class="bottom-pill-tag">De 5 a 30 minutos</span>
+                <span class="bottom-pill-tag">Veja o seu avanço por assunto</span>
+              </div>
+            </div>
+
+            <!-- PANEL 05: Painel de Métricas -->
+            <div class="tab-panel-view" id="tab-metricas">
+              <span class="display-badge-pill">PROGRESSO NOTA A NOTA</span>
+              <h3 class="display-main-heading">Acompanhe sua nota subir rumo aos 960+</h3>
+
+              <div class="mockup-window">
+                <div class="mockup-header-bar">
+                  <div class="mockup-dot mockup-dot-red"></div>
+                  <div class="mockup-dot mockup-dot-yellow"></div>
+                  <div class="mockup-dot mockup-dot-green"></div>
+                  <span
+                    style="font-size:0.75rem; color:#64748B; margin-left:8px;">portal.callonline.com.br/metricas</span>
+                </div>
+                <div class="mockup-body">
+                  <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin-bottom:18px;">
+                    <div style="background:#131B27; border-radius:8px; padding:12px; text-align:center;">
+                      <span style="font-size:0.75rem; color:#94A3B8;">MÉDIA GERAL</span>
+                      <strong style="display:block; font-size:1.5rem; color:#29D9C2; margin-top:2px;">960 pts</strong>
+                    </div>
+                    <div style="background:#131B27; border-radius:8px; padding:12px; text-align:center;">
+                      <span style="font-size:0.75rem; color:#94A3B8;">REDAÇÕES CORRIGIDAS</span>
+                      <strong style="display:block; font-size:1.5rem; color:#FFAE58; margin-top:2px;">24 textos</strong>
+                    </div>
+                    <div style="background:#131B27; border-radius:8px; padding:12px; text-align:center;">
+                      <span style="font-size:0.75rem; color:#94A3B8;">STREAK DE ESTUDO</span>
+                      <strong style="display:block; font-size:1.5rem; color:#10B981; margin-top:2px;">14 semanas
+                        🔥</strong>
+                    </div>
+                  </div>
+
+                  <div style="background:#131B27; border-radius:8px; padding:16px;">
+                    <div style="font-size:0.75rem; color:#94A3B8; margin-bottom:8px; font-weight:700;">EVOLUÇÃO
+                      HISTÓRICA DO ALUNO:</div>
+                    <div
+                      style="display:flex; align-items:flex-end; gap:16px; height:90px; padding:0 10px; border-bottom:1px solid rgba(255,255,255,0.08);">
+                      <div style="flex:1; text-align:center;">
+                        <div style="height:45px; background:rgba(255,255,255,0.1); border-radius:4px 4px 0 0;"></div>
+                        <span style="font-size:0.68rem; color:#64748B;">Redação 1 (720)</span>
+                      </div>
+                      <div style="flex:1; text-align:center;">
+                        <div style="height:60px; background:rgba(255,174,88,0.4); border-radius:4px 4px 0 0;"></div>
+                        <span style="font-size:0.68rem; color:#64748B;">Redação 4 (840)</span>
+                      </div>
+                      <div style="flex:1; text-align:center;">
+                        <div style="height:78px; background:rgba(41,217,194,0.6); border-radius:4px 4px 0 0;"></div>
+                        <span style="font-size:0.68rem; color:#64748B;">Redação 8 (920)</span>
+                      </div>
+                      <div style="flex:1; text-align:center;">
+                        <div
+                          style="height:90px; background:#29D9C2; border-radius:4px 4px 0 0; box-shadow:0 0 10px rgba(41,217,194,0.4);">
+                        </div>
+                        <span style="font-size:0.68rem; color:#29D9C2; font-weight:700;">Atual (960)</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="display-bottom-tags">
+                <span class="bottom-pill-tag">Gráficos por competência</span>
+                <span class="bottom-pill-tag">Relatório de pontos a melhorar</span>
+                <span class="bottom-pill-tag">Previsão de nota no SISU</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- AUDIENCE SECTION -->
+    <section class="audience-section" id="para-quem-e">
+      <div class="container-narrow">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Para quem é o curso de<br />
+            <span class="highlight-pill-cyan">Linguagens e Redação</span><br />
+            online do CALL?
+          </h2>
+        </div>
+
+        <div class="audience-list">
+
+          <div class="audience-row">
+            <div class="audience-number">01</div>
+            <div class="audience-info">
+              <h3 class="audience-title">Você vai prestar o ENEM e os vestibulares em 2026 e 2027</h3>
+              <p class="audience-desc">
+                Comece agora ou no seu tempo. Quem decide o ritmo é você, e os 12 meses de acesso cobrem a preparação
+                completa até a sua aprovação.
+              </p>
+            </div>
+            <div class="audience-tag-wrap">
+              <span class="audience-pill-tag">dá tempo de sobra</span>
+            </div>
+          </div>
+
+          <div class="audience-row">
+            <div class="audience-number">02</div>
+            <div class="audience-info">
+              <h3 class="audience-title">Você está no terceirão e precisa de reforço</h3>
+              <p class="audience-desc">
+                Para acompanhar o Ensino Médio sem sufoco e chegar na prova de fim de ano sem depender exclusivamente da
+                escola ou de métodos rasos.
+              </p>
+            </div>
+            <div class="audience-tag-wrap">
+              <span class="audience-pill-tag">reforço & preparação juntos</span>
+            </div>
+          </div>
+
+          <div class="audience-row">
+            <div class="audience-number">03</div>
+            <div class="audience-info">
+              <h3 class="audience-title">Você é treineiro</h3>
+              <p class="audience-desc">
+                Ainda não disputa vaga oficialmente, mas quer treinar no formato exato da prova, descobrir onde está o
+                buraco e ganhar um ano inteiro de vantagem.
+              </p>
+            </div>
+            <div class="audience-tag-wrap">
+              <span class="audience-pill-tag">largada antecipada</span>
+            </div>
+          </div>
+
+          <div class="audience-row">
+            <div class="audience-number">04</div>
+            <div class="audience-info">
+              <h3 class="audience-title">Você mora fora de Natal/RN ou tem rotina corrida</h3>
+              <p class="audience-desc">
+                Tenha em sua casa a mesma metodologia consagrada que aprovou milhares de estudantes em Medicina no
+                Nordeste, com correção individual por áudio.
+              </p>
+            </div>
+            <div class="audience-tag-wrap">
+              <span class="audience-pill-tag">a excelência de Natal na sua tela</span>
+            </div>
+          </div>
+
+          <div class="audience-row">
+            <div class="audience-number">05</div>
+            <div class="audience-info">
+              <h3 class="audience-title">Você está começando do zero</h3>
+              <p class="audience-desc">
+                As aulas vão do básico da estrutura até a autoria refinada, e o planejador monta o cronograma a partir
+                do ponto em que você está hoje.
+              </p>
+            </div>
+            <div class="audience-tag-wrap">
+              <span class="audience-pill-tag">comece de onde você está</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COMPARISON SECTION -->
+    <section class="comparison-section">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Por que o CaLL Online é <span class="highlight-pill-amber">diferente de tudo</span>?
+          </h2>
+          <p class="section-subtitle-lead">
+            Veja a diferença entre plataformas genéricas de massa e a preparação de alto padrão do CaLL em Redação.
+          </p>
+        </div>
+
+        <div class="comparison-grid">
+
+          <div class="comparison-card-generic">
+            <span class="comparison-header-badge badge-generic">Plataformas Genéricas de Massa</span>
+            <h3 class="comparison-card-title">Cursinhos tradicionais da internet</h3>
+            <ul class="comparison-list">
+              <li class="comparison-item">
+                <span class="icon-cross">✕</span>
+                <span>Correções automatizadas por Inteligência Artificial ou estagiários sem critério uniforme.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-cross">✕</span>
+                <span>Comentários frios de "copia e cola" que apenas apontam o erro sem explicar como corrigir.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-cross">✕</span>
+                <span>Modelos de redação prontos e decorados que são punidos pela banca por falta de autoria.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-cross">✕</span>
+                <span>Salas com mais de 50 mil alunos onde você é apenas mais um número sem suporte pedagógico.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-cross">✕</span>
+                <span>Devoluções que demoram até 15 dias, atrapalhando o ritmo das suas revisões.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="comparison-card-call">
+            <span class="comparison-header-badge badge-call-exclusive">PADRÃO CALL</span>
+            <h3 class="comparison-card-title">Plataforma CaLL Online</h3>
+            <ul class="comparison-list">
+              <li class="comparison-item">
+                <span class="icon-check-call">✓</span>
+                <span><strong>Correção humana criteriosa</strong> realizada por corretores treinados diretamente pelos
+                  mestres Rosemberg, Marco e Ana Claudia.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-check-call">✓</span>
+                <span><strong>Projeto de texto com autoria real:</strong> repertório sociocultural legítimo, produtivo e
+                  articulado que garante notas 900+.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-check-call">✓</span>
+                <span><strong>Acompanhamento individual:</strong> métricas claras da sua evolução e mentorias ao vivo
+                  com os professores.</span>
+              </li>
+              <li class="comparison-item">
+                <span class="icon-check-call">✓</span>
+                <span><strong>Devolução ágil em até 72 horas</strong> para você fixar o aprendizado
+                  imediatamente.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSORS SECTION -->
+    <section class="professors-online-section" id="professores">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Aprenda com as maiores referências em <span class="highlight-pill-cyan">Redação e Linguagens</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            Professores de carreira acadêmica sólida, apaixonados pelo ensino e dedicados integralmente à aprovação dos
+            seus alunos.
+          </p>
+        </div>
+
+        <div class="professors-cards-grid">
+
+          <div class="prof-card-online">
+            <div class="prof-image-header prof-video-header" data-prof="rosemberg">
+              <video class="prof-video-element" src="/assets/video-prof-rosemberg.mp4"
+                poster="/assets/poster-prof-rosemberg.jpg" playsinline preload="metadata"></video>
+              <div class="prof-video-overlay-gradient"></div>
+
+              <div class="prof-video-top-bar">
+                <span class="prof-video-live-tag">
+                  <span class="live-dot-pulse"></span> Mensagem do Professor
+                </span>
+                <button type="button" class="prof-sound-toggle-btn" aria-label="Ativar som do vídeo de Rosemberg">
+                  <svg class="icon-sound-off" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <line x1="23" y1="9" x2="17" y2="15" />
+                    <line x1="17" y1="9" x2="23" y2="15" />
+                  </svg>
+                  <svg class="icon-sound-on" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" style="display:none;">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+                  </svg>
+                  <span class="sound-label">Ativar som</span>
+                </button>
+              </div>
+
+              <div class="prof-center-play-btn" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+              </div>
+
+              <div class="prof-progress-track">
+                <div class="prof-progress-fill"></div>
+              </div>
+            </div>
+            <div class="prof-info-body">
+              <div class="prof-title-role">Coordenador Pedagógico & Fundador</div>
+              <h3 class="prof-name-headline">Prof. Rosemberg Ramalho</h3>
+              <p class="prof-quote-box">"Há escolas que ensinam conteúdo. Existem escolas que ensinam a pensar e a
+                escrever com autoria."</p>
+              <p class="prof-bio-text">
+                Uma das maiores referências do Nordeste no ensino da Redação Dissertativo-Argumentativa e Teoria
+                Literária aplicada ao ENEM. Criador do método pedagógico que prepara o aluno para articular filosofia,
+                sociologia e história de forma produtiva.
+              </p>
+              <div class="prof-pills-row">
+                <span class="prof-micro-pill">Mestre em Linguagem</span>
+                <span class="prof-micro-pill">Especialista em Redação Nota 1000</span>
+                <span class="prof-micro-pill">Autor Didático</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="prof-card-online">
+            <div class="prof-image-header prof-video-header" data-prof="marco">
+              <video class="prof-video-element" src="/assets/video-prof-marco.mp4"
+                poster="/assets/poster-prof-marco.jpg" playsinline preload="metadata"></video>
+              <div class="prof-video-overlay-gradient"></div>
+
+              <div class="prof-video-top-bar">
+                <span class="prof-video-live-tag">
+                  <span class="live-dot-pulse"></span> Mensagem do Professor
+                </span>
+                <button type="button" class="prof-sound-toggle-btn" aria-label="Ativar som do vídeo de Marco Aurélio">
+                  <svg class="icon-sound-off" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <line x1="23" y1="9" x2="17" y2="15" />
+                    <line x1="17" y1="9" x2="23" y2="15" />
+                  </svg>
+                  <svg class="icon-sound-on" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" style="display:none;">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+                  </svg>
+                  <span class="sound-label">Ativar som</span>
+                </button>
+              </div>
+
+              <div class="prof-center-play-btn" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+              </div>
+
+              <div class="prof-progress-track">
+                <div class="prof-progress-fill"></div>
+              </div>
+            </div>
+            <div class="prof-info-body">
+              <div class="prof-title-role">Coordenador de Linguagens & Fundador</div>
+              <h3 class="prof-name-headline">Prof. Marco Aurélio</h3>
+              <p class="prof-quote-box">"Uma dificuldade no Ensino Médio pode vir de anos antes. Fortalecer a base
+                gramatical e a interpretação faz toda a diferença."</p>
+              <p class="prof-bio-text">
+                Reconhecido pela precisão cirúrgica no ensino de Gramática Aplicada ao Texto, Coesão e Matriz de
+                Linguagens e Códigos. Especialista em desvendar a Teoria de Resposta ao Item (TRI) e ensinar leitura
+                analítica que elimina distratores.
+              </p>
+              <div class="prof-pills-row">
+                <span class="prof-micro-pill">Gramática Aplicada</span>
+                <span class="prof-micro-pill">Especialista em TRI</span>
+                <span class="prof-micro-pill">Análise Crítica do Discurso</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profa. Ana Cláudia -->
+          <div class="prof-card-online">
+            <div class="prof-image-header prof-video-header" data-prof="anaclaudia">
+              <video class="prof-video-element" src="/assets/video-prof-anaclaudia.mp4"
+                poster="/assets/poster-prof-anaclaudia.jpg" playsinline preload="metadata"></video>
+              <div class="prof-video-overlay-gradient"></div>
+
+              <div class="prof-video-top-bar">
+                <span class="prof-video-live-tag">
+                  <span class="live-dot-pulse"></span> Mensagem da Professora
+                </span>
+                <button type="button" class="prof-sound-toggle-btn" aria-label="Ativar som do vídeo de Ana Cláudia">
+                  <svg class="icon-sound-off" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <line x1="23" y1="9" x2="17" y2="15" />
+                    <line x1="17" y1="9" x2="23" y2="15" />
+                  </svg>
+                  <svg class="icon-sound-on" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" style="display:none;">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+                  </svg>
+                  <span class="sound-label">Ativar som</span>
+                </button>
+              </div>
+
+              <div class="prof-center-play-btn" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3" />
+                </svg>
+              </div>
+
+              <div class="prof-progress-track">
+                <div class="prof-progress-fill"></div>
+              </div>
+            </div>
+            <div class="prof-info-body">
+              <div class="prof-title-role">Especialista em Linguagens & Redação</div>
+              <h3 class="prof-name-headline">Profa. Ana Cláudia</h3>
+              <p class="prof-quote-box">"Dominar a matriz de referência do ENEM é o que transforma esforço em nota alta
+                com segurança."</p>
+              <p class="prof-bio-text">
+                Especialista de referência no ensino de Linguagens, Códigos e Produção Textual para o ENEM e
+                vestibulares concorridos. Com didática dinâmica e foco cirúrgico nas habilidades da prova, prepara o
+                estudante para ler com precisão crítica e produzir redações de excelência.
+              </p>
+              <div class="prof-pills-row">
+                <span class="prof-micro-pill">Matriz ENEM & Habilidades</span>
+                <span class="prof-micro-pill">Análise Textual Crítica</span>
+                <span class="prof-micro-pill">Mentora de Redação 900+</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         STUDENT APPROVED CAROUSEL (Inspired by Ferretto - Image 1)
+         ======================================================== -->
+    <section class="approvals-section" id="aprovados">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Quem estuda no CaLL <span class="highlight-pill-amber">conquista a vaga</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            Centenas de notas 900+ e aprovações em Medicina, Direito e nas melhores universidades públicas do país.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Marquee Carousel Track (Inspired by Image 1) -->
+      <div class="approvals-carousel-wrapper">
+        <div class="approvals-carousel-track">
+
+          <!-- Set 1 (12 Students) -->
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aprovados/aluno-med-uern-federal.jpg" alt="Rodrigo" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Rodrigo</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aprovados/aluna-direito-ufrn.jpg" alt="Camila" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Camila</div>
+              <div class="student-course-text">Direito</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aprovados/aluna-odonto-ufrn.jpg" alt="Beatriz" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Beatriz</div>
+              <div class="student-course-text">Odontologia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aprovados/aluna-psicologia-ufrn.jpg" alt="Juliana" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Juliana</div>
+              <div class="student-course-text">Psicologia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-blue">
+              <img src="/assets/aprovados/aluno-ti-ufrn.jpg" alt="Lucas" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Lucas</div>
+              <div class="student-course-text">T.I.</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aprovados/aluno-jornalismo-ufrn.jpg" alt="Matheus" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Matheus</div>
+              <div class="student-course-text">Jornalismo</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aprovados/aluno-geografia-ifrn.jpg" alt="Gabriel" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Gabriel</div>
+              <div class="student-course-text">Geografia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aluna-aprovada-1.jpg" alt="Letícia" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Letícia</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aluna-aprovada-2.jpg" alt="Mariana" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Mariana</div>
+              <div class="student-course-text">Direito</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-blue">
+              <img src="/assets/aluno-aprovado-1.jpg" alt="Rafael" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Rafael</div>
+              <div class="student-course-text">Engenharia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aluna-aprovada-3.jpg" alt="Sofia" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Sofia</div>
+              <div class="student-course-text">Biomedicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aluno-aprovado-2.jpg" alt="Felipe" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Felipe</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+          <!-- Set 2 (Duplicate for Seamless Infinite Marquee Loop) -->
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aprovados/aluno-med-uern-federal.jpg" alt="Rodrigo" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Rodrigo</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aprovados/aluna-direito-ufrn.jpg" alt="Camila" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Camila</div>
+              <div class="student-course-text">Direito</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aprovados/aluna-odonto-ufrn.jpg" alt="Beatriz" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Beatriz</div>
+              <div class="student-course-text">Odontologia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aprovados/aluna-psicologia-ufrn.jpg" alt="Juliana" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Juliana</div>
+              <div class="student-course-text">Psicologia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-blue">
+              <img src="/assets/aluno-ti-ufrn.jpg" alt="Lucas" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Lucas</div>
+              <div class="student-course-text">T.I.</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aprovados/aluno-jornalismo-ufrn.jpg" alt="Matheus" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Matheus</div>
+              <div class="student-course-text">Jornalismo</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aprovados/aluno-geografia-ifrn.jpg" alt="Gabriel" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Gabriel</div>
+              <div class="student-course-text">Geografia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aluna-aprovada-1.jpg" alt="Letícia" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Letícia</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-amber">
+              <img src="/assets/aluna-aprovada-2.jpg" alt="Mariana" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Mariana</div>
+              <div class="student-course-text">Direito</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-blue">
+              <img src="/assets/aluno-aprovado-1.jpg" alt="Rafael" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Rafael</div>
+              <div class="student-course-text">Engenharia</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-cyan">
+              <img src="/assets/aluna-aprovada-3.jpg" alt="Sofia" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Sofia</div>
+              <div class="student-course-text">Biomedicina</div>
+            </div>
+          </div>
+
+          <div class="student-carousel-item" aria-hidden="true">
+            <div class="student-card-photo-box border-teal">
+              <img src="/assets/aluno-aprovado-2.jpg" alt="Felipe" class="student-photo-img" />
+            </div>
+            <div class="student-info-meta">
+              <div class="student-name-text">Felipe</div>
+              <div class="student-course-text">Medicina</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="carousel-pause-hint">Passe o mouse para pausar</div>
+
+    </section>
+
+    <!-- GUARANTEES / RISK REVERSAL -->
+    <section class="guarantees-section" id="garantia">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Matricule-se hoje <span class="highlight-pill-cyan">sem preocupação</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            Sua inscrição é 100% protegida. Você tem 7 dias para testar a plataforma, assistir às aulas e enviar suas
+            redações com risco zero.
+          </p>
+        </div>
+
+        <div class="guarantees-split-grid">
+
+          <div class="guarantee-card">
+            <span class="guarantee-pill-header guarantee-pill-cyan">GARANTIA DE 7 DIAS</span>
+            <h3 class="guarantee-card-title">Teste tudo antes de decidir</h3>
+            <p class="guarantee-card-desc">
+              Você entra, assiste às aulas, envia sua redação, ouve o feedback em áudio do corretor e explora toda a
+              plataforma. Se em até 7 dias concluir que não é para você, devolvemos 100% do seu dinheiro.
+            </p>
+
+            <ul class="guarantee-checklist">
+              <li class="guarantee-check-item">
+                <span class="icon">✓</span>
+                <span>É só pedir pelo WhatsApp ou e-mail de suporte. Sem formulários longos e sem entrevista de
+                  cancelamento.</span>
+              </li>
+              <li class="guarantee-check-item">
+                <span class="icon">✓</span>
+                <span>Reembolso integral, incluindo a primeira parcela paga.</span>
+              </li>
+              <li class="guarantee-check-item">
+                <span class="icon">✓</span>
+                <span>Sem multas, sem taxas ocultas e sem qualquer burocracia.</span>
+              </li>
+            </ul>
+
+            <div class="guarantee-card-footer-note">
+              Sete dias dá para estudar de verdade, não só dar uma olhada.
+            </div>
+          </div>
+
+        </div>
+
+        <div class="guarantee-cta-center">
+          <a href="#oferta" class="btn-cta-giant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Garantir minha vaga com risco zero</span>
+          </a>
+          <p style="font-size:0.8rem; color:#64748B; margin-top:10px;">12x de R$ 99,90 sem juros, ou R$ 997,00 à vista.
+            Compra segura.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section" id="oferta">
+      <div class="container">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Tudo isso por <span class="highlight-pill-cyan">12x de R$ 99,90</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            A condição de lançamento do CaLL Online é por tempo limitado e a melhor oferta do ano: 12 meses de acesso
+            completo e 7 dias de garantia incondicional.
+          </p>
+        </div>
+
+        <div class="pricing-single-giant-card">
+          <div class="pricing-giant-glow"></div>
+
+          <div class="pricing-left-col">
+            <div class="pricing-number-block">
+              <div class="price-installment-giant">
+                <span class="prefix">12x</span> R$ 99,90
+              </div>
+              <div class="price-cash-sub">sem juros, ou R$ 997,00 à vista</div>
+            </div>
+
+            <ul class="pricing-features-checklist">
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>12 meses de acesso</strong> à plataforma completa do CaLL Online;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>7 dias de garantia incondicional</strong>;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Todas as áreas:</strong> Redação Completa + Linguagens, Códigos e TRI;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Correção humana criteriosa com áudio:</strong> 4 redações por mês corrigidas em até
+                  72h;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Aulas gravadas e masterclasses:</strong> com os professores Rosemberg Ramalho, Ana Claudia
+                  e Marco Aurélio;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>+120 propostas inéditas de redação:</strong> com coletâneas comentadas e dicas de
+                  repertórios;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Ferramenta Lock In:</strong> treinos rápidos de 5 a 30 minutos em formato flashcard e
+                  múltipla escolha;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Plantões de dúvidas ao vivo quinzenais:</strong> com feedback pedagógico direto;</span>
+              </li>
+              <li class="pricing-check-row">
+                <span class="pricing-check-icon">✓</span>
+                <span><strong>Plataforma 100% responsiva:</strong> assista pelo celular, tablet ou computador onde você
+                  estiver.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pricing-right-col">
+            <button type="button" class="btn-cta-giant right-box-btn-cta" data-open-checkout="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>Garantir minha vaga</span>
+            </button>
+
+            <p class="right-box-security-msg">Compra segura pelo site oficial. Oferta por tempo limitado.</p>
+
+            <ul class="right-box-badges-list">
+              <li class="right-badge-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Acesso imediato à plataforma</span>
+              </li>
+              <li class="right-badge-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Garantia incondicional de 7 dias</span>
+              </li>
+              <li class="right-badge-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Compra segura e criptografada</span>
+              </li>
+              <li class="right-badge-item">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>Devolução ágil em até 72h</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-online-section" id="duvidas">
+      <div class="container-narrow">
+
+        <div class="section-header-center">
+          <h2 class="section-title-large">
+            Perguntas <span class="highlight-pill-amber">frequentes</span>
+          </h2>
+          <p class="section-subtitle-lead">
+            Tire todas as suas dúvidas sobre a plataforma CaLL Online antes de começar.
+          </p>
+        </div>
+
+        <div class="faq-accordion-container">
+
+          <div class="faq-card-item open">
+            <button class="faq-question-btn">
+              <span>Como funcionam as correções de redação e o áudio explicativo?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer-body">
+              <p>
+                Você envia sua redação digitada ou manuscrita (foto/scanner) diretamente na plataforma. Nossa banca de
+                corretores especialistas analisa linha por linha, marca os pontos de melhoria nas 5 competências do ENEM
+                e grava um áudio personalizado explicando exatamente o que você precisa ajustar para alcançar os 960+ ou
+                a nota 1000. O prazo de devolução é de até 72 horas úteis.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-card-item">
+            <button class="faq-question-btn">
+              <span>O curso aborda apenas Redação ou também a prova de Linguagens do ENEM?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer-body">
+              <p>
+                O CaLL Online aborda a preparação completa do Primeiro Dia do ENEM: todo o curso de Redação com o Prof.
+                Rosemberg Ramalho e o curso de Linguagens, Códigos e suas Tecnologias com o Prof. Marco Aurélio. Você
+                aprende a desvendar a matriz da TRI, técnicas de leitura rápida e eliminação de distratores.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-card-item">
+            <button class="faq-question-btn">
+              <span>Como funciona a Garantia de 7 Dias?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer-body">
+              <p>
+                A partir do momento da sua inscrição, você tem 7 dias corridos para acessar todas as aulas, baixar
+                materiais, explorar a plataforma e enviar sua primeira redação. Se por qualquer motivo sentir que o
+                método não é para você, basta nos enviar uma mensagem no WhatsApp ou suporte por e-mail e estornamos
+                100% do valor pago, sem burocracia nem perguntas.
+              </p>
+            </div>
+          </div>
+
+
+
+          <div class="faq-card-item">
+            <button class="faq-question-btn">
+              <span>Por quanto tempo terei acesso à plataforma?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer-body">
+              <p>
+                O acesso do plano anual é de 12 meses completos a partir da data de matrícula, cobrindo todo o
+                calendário de preparação até as provas oficiais do ENEM e vestibulares.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-card-item">
+            <button class="faq-question-btn">
+              <span>Quais são as formas de pagamento aceitas?</span>
+              <span class="faq-toggle-icon">+</span>
+            </button>
+            <div class="faq-answer-body">
+              <p>
+                Aceitamos cartão de crédito em até 12x sem juros, PIX com liberação imediata de acesso e boleto bancário
+                à vista.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL BANNER -->
+    <section class="final-cta-section">
+      <div class="container">
+
+        <div class="final-cta-box">
+          <h2 class="final-cta-title">
+            Sua vaga na universidade começa com uma <span class="highlight-pill-cyan">redação 960+</span>
+          </h2>
+          <p class="final-cta-p">
+            Não arrisque seu futuro estudando com métodos genéricos e correções de robô. Junte-se ao CaLL Online e tenha
+            em suas mãos o método que mais aprova em Medicina e Direito no Nordeste.
+          </p>
+          <a href="#oferta" class="btn-cta-giant">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Quero ser aluno do CaLL Online</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <img src="/assets/logo-call-hd.png" alt="CaLL Logo" style="height:34px;" />
+            <span class="badge-online-pill">ONLINE</span>
+          </div>
+          <p class="footer-brand-bio">
+            CaLL - Centro de Aperfeiçoamento de Língua e Linguagem. Mais de 25 anos preparando os estudantes com
+            excelência para o ENEM e os vestibulares mais disputados do país.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">A Plataforma</h4>
+          <ul class="footer-links-list">
+            <li><a href="#recursos">Recursos do Curso</a></li>
+            <li><a href="#como-funciona">Metodologia</a></li>
+            <li><a href="#professores">Professores</a></li>
+            <li><a href="#aprovados">Mural de Aprovados</a></li>
+            <li><a href="#oferta">Planos e Preços</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Outras Páginas</h4>
+          <ul class="footer-links-list">
+            <li><a href="/institucional.html">Sede Presencial (Lagoa Nova/RN)</a></li>
+            <li><a href="/index.html">Operação Reta Final ENEM</a></li>
+            <li><a href="#garantia">Garantia Incondicional</a></li>
+            <li><a href="#duvidas">Central de Dúvidas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Atendimento Oficial</h4>
+          <p style="font-size:0.85rem; color:#CBD5E1; margin-bottom:8px;">
+            Dúvidas sobre matrículas ou turmas? Fale com nossos consultores pedagógicos.
+          </p>
+          <a href="https://wa.me/5584981090299?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20sobre%20o%20CaLL%20Online."
+            target="_blank" rel="noopener noreferrer"
+            style="color:var(--co-green-cta); font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:6px;">
+            <span>WhatsApp: (84) 98109-0299</span>
+          </a>
+          <p style="font-size:0.8rem; color:#64748B; margin-top:8px;">
+            Sede: Rua Prof. Antônio Campos, 2274, Lagoa Nova, Natal/RN
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <span>&copy; 2026 CaLL - Centro de Aperfeiçoamento de Língua e Linguagem. Todos os direitos reservados.</span>
+        <span>Preparação de Alta Performance para o ENEM.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5584981090299?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Turma%20Online%20do%20CaLL!"
+    target="_blank" rel="noopener noreferrer" class="floating-whatsapp-btn" title="Precisa de ajuda? Fale no WhatsApp">
+    <span class="floating-whatsapp-badge">1</span>
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+    </svg>
+  </a>
+
+  <!-- Script -->
+  <script type="module" src="/src/online.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+name: Backend Tests (Functions & Render)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'functions/**'
+      - 'render-email-service/**'
+      - '.github/workflows/ci-tests.yml'
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-functions:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: functions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: functions/package-lock.json
+      - run: npm ci
+      - run: npm test
+
+  test-render-email:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: render-email-service
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: render-email-service/package-lock.json
+      - run: npm ci
+      - run: npm test

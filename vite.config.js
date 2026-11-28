@@ -10,6 +10,8 @@ export default defineConfig({
         institucional: resolve(process.cwd(), 'institucional.html'),
         retafinalenem: resolve(process.cwd(), 'retafinalenem/index.html'),
         enem: resolve(process.cwd(), 'enem-reta-final/index.html'),
+        online: resolve(process.cwd(), 'online.html'),
+        onlineDir: resolve(process.cwd(), 'online/index.html'),
       },
     },
   },
